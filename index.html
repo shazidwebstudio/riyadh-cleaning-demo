@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خدمة تنظيف الرياض — تنظيف منازل ومكاتب في الرياض</title>
+<meta name="description" content="تنظيف احترافي للمنازل والفلل والمكاتب في الرياض. حجز في نفس اليوم، فريق مدرَّب، ضمان الرضا. اتصل +966 56 186 3408 أو واتساب.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="خدمة تنظيف الرياض — نموذج صفحة هبوط">
+<meta property="og:description" content="نموذج تجريبي عربي/إنجليزي لخدمة تنظيف الرياض — اتصال، واتساب، وحجز واضح.">
+<link rel="icon" href="https://riyadhcleaningservice.com/assets/images/resources/logo-1.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --brand:#0d8f63;
+    --brand-dark:#0a6b4a;
+    --ink:#0c241c;
+    --muted:#5a6e66;
+    --cream:#f2f8f5;
+    --line:#dce8e2;
+    --gold:#e8a035;
+    --shadow:0 16px 40px rgba(12,36,28,.10);
+    --radius:18px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"DM Sans", system-ui, sans-serif;
+    color:var(--ink);
+    background:#fff;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .wrap{width:min(1120px,92%);margin-inline:auto}
+
+  /* ---------- language switch ---------- */
+  .lang{position:fixed;top:14px;right:14px;z-index:60;display:flex;gap:6px;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:999px;padding:5px;box-shadow:var(--shadow)}
+  .lang button{border:0;background:transparent;font:600 13px/1 "Segoe UI",sans-serif;color:var(--muted);cursor:pointer;padding:7px 13px;border-radius:999px;transition:.2s}
+  .lang button.active{background:var(--brand);color:#fff}
+  .lang button:hover:not(.active){background:var(--cream)}
+
+  /* ---------- top bar ---------- */
+  .topbar{background:var(--ink);color:#dcefe6;font-size:13px;padding:8px 0}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .topbar span{display:inline-flex;align-items:center;gap:6px}
+  .topbar a{color:#fff;font-weight:600}
+  .topbar a:hover{color:var(--gold)}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--brand);display:inline-block;animation:pulse 1.6s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .logo{display:flex;align-items:center;gap:10px}
+  .logo img{width:44px;height:44px;object-fit:contain}
+  .logo b{font-size:18px;letter-spacing:.2px}
+  .logo small{display:block;font-size:11px;color:var(--muted);font-weight:500;letter-spacing:.4px}
+  .nav-links{display:flex;gap:26px;font-weight:600;font-size:14.5px}
+  .nav-links a{color:var(--ink)}
+  .nav-links a:hover{color:var(--brand)}
+  .nav-cta{display:flex;align-items:center;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font:700 15px/1 "Segoe UI",sans-serif;padding:14px 26px;border-radius:999px;cursor:pointer;
+    transition:.22s;border:0;white-space:nowrap;
+  }
+  .btn-green{background:var(--brand);color:#fff}
+  .btn-green:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 12px 26px rgba(14,159,110,.35)}
+  .btn-ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+  .btn-gold{background:var(--gold);color:#fff}
+  .btn-gold:hover{filter:brightness(1.05);transform:translateY(-2px)}
+  .burger{display:none;background:none;border:0;font-size:26px;cursor:pointer;color:var(--ink)}
+
+  /* ---------- inline SVG icons ---------- */
+  .ic{width:1em;height:1em;flex:none;vertical-align:-.125em}
+  .ic-line{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .ic-fill{fill:currentColor;stroke:none}
+  .gold{color:var(--gold)}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;background:linear-gradient(120deg,#0d3b2e 0%,#12624a 60%,#0e9f6e 100%);color:#fff;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 400px at 85% 15%,rgba(242,169,59,.22),transparent 60%)}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:74px 0 84px}
+  .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600;letter-spacing:.3px}
+  .hero h1{font-size:clamp(34px,5.2vw,58px);line-height:1.08;margin:20px 0 16px;letter-spacing:-.5px}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero p{font-size:17px;color:#d9eee5;max-width:52ch;margin-bottom:28px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-note{margin-top:18px;font-size:13px;color:#b9d9cc;display:flex;gap:8px;align-items:center}
+  .hero-note .ic{width:15px;height:15px;color:var(--gold)}
+  .hero-note b{color:#fff}
+  .hero-card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:26px;backdrop-filter:blur(4px)}
+  .hero-card h3{font-size:19px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+  .hero-card ul{list-style:none;display:grid;gap:11px}
+  .hero-card li{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:#e9f6f1}
+  .hero-card li::before{content:"";width:17px;height:17px;flex:none;margin-top:2px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f2a93b' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat}
+  .hero-tick{display:flex;gap:28px;margin-top:22px;flex-wrap:wrap}
+  .hero-tick div b{font-size:26px;display:block;color:var(--gold)}
+  .hero-tick div b .ic{width:.85em;height:.85em;vertical-align:-.08em}
+  .hero-tick div span{font-size:12.5px;color:#c4e3d7}
+
+  /* ---------- sections ---------- */
+  section{padding:72px 0}
+  .sec-kicker{display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:2.5px;color:var(--brand);text-transform:uppercase;margin-bottom:10px}
+  .sec-title{font-size:clamp(26px,3.6vw,40px);line-height:1.15;letter-spacing:-.4px;max-width:24ch}
+  .sec-sub{color:var(--muted);margin-top:12px;max-width:60ch}
+  .head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+
+  /* about */
+  .about{background:var(--cream)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .about-imgs{position:relative}
+  .about-imgs img{border-radius:var(--radius);box-shadow:var(--shadow)}
+  .about-imgs img.main{aspect-ratio:4/3.4;object-fit:cover;width:100%}
+  .about-imgs img.accent{position:absolute;right:-14px;bottom:-18px;width:46%;border:6px solid #fff;border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+  .exp-badge{position:absolute;top:-18px;left:-14px;background:var(--gold);color:#fff;border-radius:16px;padding:14px 18px;text-align:center;box-shadow:var(--shadow)}
+  .exp-badge b{font-size:26px;display:block;line-height:1}
+  .exp-badge span{font-size:11.5px;font-weight:700;letter-spacing:.4px}
+  .about-txt h2{font-size:clamp(24px,3vw,34px);margin:8px 0 16px;letter-spacing:-.3px}
+  .about-txt p{color:var(--muted);margin-bottom:14px}
+  .about-feats{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0 26px}
+  .about-feats li{display:flex;gap:9px;align-items:center;font-weight:600;font-size:14.5px}
+  .about-feats li::before{content:"";width:24px;height:24px;border-radius:50%;background-color:var(--brand);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E");background-size:13px;background-position:center;background-repeat:no-repeat;flex:none}
+
+  /* services */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:.25s;position:relative;overflow:hidden}
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+  .card .ico{width:54px;height:54px;border-radius:15px;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:16px}
+  .card h3{font-size:18.5px;margin-bottom:9px}
+  .card p{color:var(--muted);font-size:14.5px}
+  .card .tag{position:absolute;top:18px;right:18px;background:var(--cream);color:var(--brand);font-size:11.5px;font-weight:800;letter-spacing:.4px;padding:5px 11px;border-radius:999px}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  .gallery img{aspect-ratio:1;object-fit:cover;border-radius:14px;transition:.3s;width:100%}
+  .gallery img:hover{transform:scale(1.04);box-shadow:var(--shadow)}
+
+  /* why */
+  .why{background:linear-gradient(140deg,#0d3b2e,#12624a 70%);color:#fff}
+  .why .sec-kicker{color:var(--gold)}
+  .why .sec-sub{color:#c4e3d7}
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+  .why-item{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:var(--radius);padding:26px;transition:.25s}
+  .why-item:hover{background:rgba(255,255,255,.12);transform:translateY(-4px)}
+  .why-item .num{font-size:13px;font-weight:800;color:var(--gold);letter-spacing:2px}
+  .why-item h3{font-size:17px;margin:12px 0 8px}
+  .why-item p{font-size:14px;color:#cfe6dc}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+  .step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 20px;text-align:center}
+  .step .n{width:46px;height:46px;margin:0 auto 14px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
+  .step h3{font-size:15.5px;margin-bottom:8px}
+  .step p{font-size:13.5px;color:var(--muted)}
+
+  /* reviews */
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .review{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .review .stars{color:var(--gold);display:flex;gap:3px;margin-bottom:12px}
+  .review .stars .ic{width:15px;height:15px}
+  .review p{font-size:14.5px;color:#3d514a;font-style:italic}
+  .review .who{margin-top:14px;display:flex;align-items:center;gap:11px}
+  .review .who .av{width:40px;height:40px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+  .review .who b{font-size:14px;display:block}
+  .review .who span{font-size:12.5px;color:var(--muted)}
+
+  /* contact */
+  .contact{background:var(--cream)}
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+  .info-list{list-style:none;display:grid;gap:16px;margin:26px 0}
+  .info-list li{display:flex;gap:15px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .info-list .ic{width:44px;height:44px;flex:none;border-radius:12px;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:20px}
+  .info-list .ic svg{width:22px;height:22px}
+  .info-list b{display:block;font-size:14px;margin-bottom:2px}
+  .info-list a{color:var(--brand);font-weight:700;font-size:16px}
+  .info-list p{color:var(--muted);font-size:14px}
+  .form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+  .form h3{font-size:21px;margin-bottom:6px}
+  .form p{color:var(--muted);font-size:14px;margin-bottom:20px}
+  .form input,.form textarea,.form select{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:13px 15px;font:inherit;font-size:14.5px;margin-bottom:14px;background:#fbfefc;transition:.2s}
+  .form input:focus,.form textarea:focus,.form select:focus{outline:none;border-color:var(--brand);background:#fff}
+  .form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form .btn{width:100%}
+  .form .fine{font-size:12px;color:var(--muted);margin-top:12px;text-align:center}
+  .map{overflow:hidden;border-radius:var(--radius);box-shadow:var(--shadow);margin-top:44px;border:1px solid var(--line)}
+  .map iframe{display:block;width:100%;height:320px;border:0}
+
+  /* CTA band */
+  .ctaband{background:linear-gradient(120deg,#f2a93b,#e8912a);color:#fff;padding:56px 0}
+  .ctaband .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  .ctaband h2{font-size:clamp(24px,3.4vw,36px);letter-spacing:-.3px;max-width:22ch}
+  .ctaband p{opacity:.92;margin-top:8px}
+  .ctaband .btn{background:#0d3b2e;color:#fff}
+  .ctaband .btn:hover{background:var(--ink);transform:translateY(-2px)}
+
+  /* footer */
+  footer{background:var(--ink);color:#bfd6cc;padding:54px 0 30px;font-size:14px}
+  .foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:34px}
+  .foot h4{color:#fff;font-size:15px;margin-bottom:16px}
+  .foot a{display:block;margin-bottom:9px;color:#bfd6cc}
+  .foot a:hover{color:var(--gold)}
+  .foot p{margin-bottom:9px}
+  .foot .logo{margin-bottom:14px}
+  .foot .logo small{color:#8faea1}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:38px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px;color:#8faea1}
+
+  /* mobile sticky bar */
+  .stickybar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:70;grid-template-columns:1fr 1fr;box-shadow:0 -6px 20px rgba(0,0,0,.15)}
+  .stickybar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:16px;font-weight:800;font-size:14.5px;color:#fff}
+  .stickybar a.call{background:var(--brand)}
+  .stickybar a.wa{background:#25d366}
+
+  /* ---------- Arabic (RTL) ---------- */
+  .demo-banner{background:#0c241c;color:#dcefe6;font-size:13px;padding:10px 0;text-align:center;border-bottom:1px solid rgba(255,255,255,.08)}
+  .demo-banner b{color:var(--gold);font-weight:700}
+  .demo-banner a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+
+  html[lang="ar"]{direction:rtl}
+  html[lang="ar"] body{font-family:"Noto Sans Arabic", "DM Sans", system-ui, sans-serif}
+  html[lang="ar"] .hero::before{background:radial-gradient(900px 400px at 15% 15%,rgba(242,169,59,.22),transparent 60%)}
+  html[lang="ar"] .hero h1{letter-spacing:0;line-height:1.25}
+  html[lang="ar"] .card .tag{right:auto;left:18px}
+  html[lang="ar"] .about-imgs img.accent{right:auto;left:-14px}
+  html[lang="ar"] .exp-badge{left:auto;right:-14px}
+  html[lang="ar"] .lang{right:auto;left:14px}
+
+  /* ---------- responsive ---------- */
+  @media(max-width:960px){
+    .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:18px 6%;gap:16px;border-bottom:1px solid var(--line);box-shadow:0 20px 40px rgba(0,0,0,.08)}
+    .nav-links.open{display:flex}
+    .burger{display:block}
+    .hero .wrap{grid-template-columns:1fr;padding:54px 0 64px}
+    .hero-card{margin-top:6px}
+    .about-grid{grid-template-columns:1fr;gap:40px}
+    .cards,.why-grid,.reviews{grid-template-columns:1fr 1fr}
+    .gallery{grid-template-columns:repeat(3,1fr)}
+    .steps{grid-template-columns:1fr 1fr}
+    .contact-grid{grid-template-columns:1fr}
+    .foot{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:600px){
+    .cards,.why-grid,.reviews{grid-template-columns:1fr}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:1fr}
+    .hero-cta{flex-direction:column}
+    .hero-cta .btn{width:100%}
+    .foot{grid-template-columns:1fr}
+    .nav-cta .btn{display:none}
+    body{padding-bottom:70px}
+    .stickybar{display:grid}
+    .form .row{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<!-- concept demo note -->
+<div class="demo-banner">
+  <div class="wrap"><span data-i="demoBanner"><b>نموذج تجريبي</b> — صفحة هبوط عربية/إنجليزية لخدمة تنظيف الرياض · إعداد <a href="mailto:shazid.webstudio@gmail.com">shazid.webstudio@gmail.com</a></span></div>
+</div>
+
+<!-- language switcher — Arabic default -->
+<div class="lang" role="group" aria-label="Language">
+  <button id="btnAr" class="active" onclick="setLang('ar')">العربية</button>
+  <button id="btnEn" onclick="setLang('en')">English</button>
+</div>
+
+<!-- top bar -->
+<div class="topbar">
+  <div class="wrap">
+    <span><i class="dot"></i><span data-i="open">Open today 8:00 AM – 5:00 PM</span></span>
+    <span data-i="serving">Serving all Riyadh · <a href="tel:+966561863408">+966 56 186 3408</a></span>
+  </div>
+</div>
+
+<!-- header -->
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Riyadh Cleaning Service">
+      <img src="https://riyadhcleaningservice.com/assets/images/resources/logo-1.png" alt="Riyadh Cleaning Service logo">
+      <span><b>Riyadh Cleaning</b><small data-i="tagline">Home &amp; Office Cleaning</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#services" data-i="navServices">Services</a>
+      <a href="#gallery" data-i="navGallery">Gallery</a>
+      <a href="#why" data-i="navWhy">Why Us</a>
+      <a href="#reviews" data-i="navReviews">Reviews</a>
+      <a href="#contact" data-i="navContact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-green" href="tel:+966561863408"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span data-i="callNow">Call Now</span></a>
+      <button class="burger" id="burger" aria-label="Menu"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<!-- hero -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="hero-badge"><svg class="ic ic-fill gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg> <span data-i="heroBadge">Trusted local cleaners in Riyadh</span></span>
+      <h1 data-i="heroTitle">A Clean Home, <em>Done Right.</em></h1>
+      <p data-i="heroSub">Professional home, villa and office cleaning in Riyadh — trained staff, safe products, and a spotless result every single visit.</p>
+      <div class="hero-cta">
+        <a class="btn btn-green" href="tel:+966561863408"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span data-i="callNow2">Call +966 56 186 3408</span></a>
+        <a class="btn btn-gold" target="_blank" rel="noopener" href="https://wa.me/966561863408?text=Hi%2C%20I%20would%20like%20to%20book%20a%20cleaning%20service"><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg> <span data-i="whatsapp">WhatsApp Us</span></a>
+      </div>
+      <div class="hero-note"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i="heroNote"><b>Same-day booking</b> — call before 2 PM and we come today.</span></div>
+    </div>
+    <div class="hero-card">
+      <h3><svg class="ic ic-fill gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.5 9.5L24 12l-9.5 2.5L12 24l-2.5-9.5L0 12l9.5-2.5z"/></svg> <span data-i="cardTitle">Why families pick us</span></h3>
+      <ul>
+        <li data-i="card1">Trained &amp; background-checked cleaners</li>
+        <li data-i="card2">Safe, eco-friendly cleaning products</li>
+        <li data-i="card3">On-time, every time — guaranteed</li>
+        <li data-i="card4">Satisfaction guarantee: we re-clean free</li>
+      </ul>
+      <div class="hero-tick">
+        <div><b>10+</b><span data-i="stat1">Years experience</span></div>
+        <div><b><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></b><span data-i="stat2">Local Riyadh team</span></div>
+        <div><b>2h</b><span data-i="stat3">Typical reply time</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- about -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-imgs">
+      <img class="main" src="https://riyadhcleaningservice.com/assets/images/about/about-v1-img1.jpg" alt="Cleaning team at work in a Riyadh home">
+      <img class="accent" src="https://riyadhcleaningservice.com/assets/images/about/about-v1-img2.jpg" alt="Spotless cleaned room">
+      <div class="exp-badge"><b>10+</b><span data-i="expYears">YEARS<br>EXPERIENCE</span></div>
+    </div>
+    <div class="about-txt">
+      <span class="sec-kicker" data-i="aboutKicker">ABOUT US</span>
+      <h2 data-i="aboutTitle">Riyadh’s trusted local cleaning company</h2>
+      <p data-i="aboutP1">We are a family-run cleaning company based on Siddiq Road, Riyadh. Every home, villa and office we clean gets the same promise: meticulous attention to detail and a genuinely friendly team.</p>
+      <p data-i="aboutP2">No subcontracting, no surprises. Your cleaner is our employee — trained, insured and accountable.</p>
+      <ul class="about-feats">
+        <li data-i="feat1">100% satisfaction guarantee</li>
+        <li data-i="feat2">Transparent flat pricing</li>
+        <li data-i="feat3">Eco-friendly products</li>
+        <li data-i="feat4">Flexible scheduling</li>
+      </ul>
+      <a class="btn btn-green" href="#contact" data-i="getQuote">Get a Free Quote →</a>
+    </div>
+  </div>
+</section>
+
+<!-- services -->
+<section id="services">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="sec-kicker" data-i="servKicker">OUR SERVICES</span>
+        <h2 class="sec-title" data-i="servTitle">Everything your home or office needs</h2>
+        <p class="sec-sub" data-i="servSub">One trusted team for all your cleaning — book by the hour or a full deep clean.</p>
+      </div>
+      <a class="btn btn-ghost" href="#contact" data-i="servBtn">See All Services →</a>
+    </div>
+    <div class="cards">
+      <div class="card"><span class="tag" data-i="tag1">POPULAR</span><div class="ico"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg></div><h3 data-i="s1t">Home &amp; Villa Cleaning</h3><p data-i="s1d">From living areas to those hard-to-reach corners — every detail addressed.</p></div>
+      <div class="card"><span class="tag" data-i="tag2">BY HOUR</span><div class="ico"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><h3 data-i="s2t">Hourly Cleaning</h3><p data-i="s2d">Flexible part-time cleaning by the hour, perfect for busy families.</p></div>
+      <div class="card"><span class="tag" data-i="tag3">FRESH</span><div class="ico"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3 data-i="s3t">Sofa &amp; Carpet Cleaning</h3><p data-i="s3d">Stains, dust and allergens gone — your sofa and carpets restored.</p></div>
+      <div class="card"><div class="ico"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8h-2v-2a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v2H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1zM7 7h10v2H7v-2zm13 12H4V10h16v9z"/></svg></div><h3 data-i="s4t">Kitchen Deep Clean</h3><p data-i="s4d">Grease, grime and stains removed from every surface and appliance.</p></div>
+      <div class="card"><div class="ico"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l3-3 3 3 4-4 4 4"/></svg></div><h3 data-i="s5t">Window &amp; Floor Cleaning</h3><p data-i="s5d">Streak-free windows and spotless floors for that fresh, light feel.</p></div>
+      <div class="card"><div class="ico"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/></svg></div><h3 data-i="s6t">Office Cleaning</h3><p data-i="s6d">Regular, reliable cleaning that keeps your workplace professional.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- gallery -->
+<section id="gallery" style="background:var(--cream)">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="sec-kicker" data-i="galKicker">OUR WORK</span>
+        <h2 class="sec-title" data-i="galTitle">Spotless results, every time</h2>
+      </div>
+    </div>
+    <div class="gallery">
+      <img src="https://riyadhcleaningservice.com/assets/images/project/project-v1-img1.jpg" alt="Floor cleaning result">
+      <img src="https://riyadhcleaningservice.com/assets/images/project/project-v1-img2.jpg" alt="Office cleaning">
+      <img src="https://riyadhcleaningservice.com/assets/images/project/project-v1-img3.jpg" alt="Kitchen cleaning">
+      <img src="https://riyadhcleaningservice.com/assets/images/project/project-v1-img4.jpg" alt="House cleaning">
+      <img src="https://riyadhcleaningservice.com/assets/images/project/project-v1-img5.jpg" alt="Window cleaning">
+    </div>
+  </div>
+</section>
+
+<!-- why us -->
+<section class="why" id="why">
+  <div class="wrap">
+    <span class="sec-kicker" data-i="whyKicker">WHY CHOOSE US</span>
+    <h2 class="sec-title" data-i="whyTitle">We make absolutely any place clean, neat &amp; tidy</h2>
+    <p class="sec-sub" data-i="whySub">The small things matter — that's why Riyadh families keep us coming back.</p>
+    <div class="why-grid">
+      <div class="why-item"><div class="num" data-i="w1n">01</div><h3 data-i="w1t">Quality</h3><p data-i="w1d">Commitment to the highest standards on every single visit.</p></div>
+      <div class="why-item"><div class="num" data-i="w2n">02</div><h3 data-i="w2t">Reliability</h3><p data-i="w2d">We arrive on time, every time — your schedule is respected.</p></div>
+      <div class="why-item"><div class="num" data-i="w3n">03</div><h3 data-i="w3t">Friendly Team</h3><p data-i="w3d">Polite, professional staff you'll be happy to welcome home.</p></div>
+      <div class="why-item"><div class="num" data-i="w4n">04</div><h3 data-i="w4t">Safe Products</h3><p data-i="w4d">Family- and pet-friendly cleaning that's gentle and effective.</p></div>
+      <div class="why-item"><div class="num" data-i="w5n">05</div><h3 data-i="w5t">Fair Pricing</h3><p data-i="w5d">Clear, upfront quotes. No hidden fees, no surprises.</p></div>
+      <div class="why-item"><div class="num" data-i="w6n">06</div><h3 data-i="w6t">Guarantee</h3><p data-i="w6d">Not happy with a corner? We re-clean it free of charge.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- how it works -->
+<section id="process">
+  <div class="wrap">
+    <div class="head" style="justify-content:center;text-align:center">
+      <div>
+        <span class="sec-kicker" data-i="prKicker">HOW IT WORKS</span>
+        <h2 class="sec-title" data-i="prTitle">Booked in 3 easy steps</h2>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3 data-i="st1t">Call or WhatsApp</h3><p data-i="st1d">Tell us your place, size and what you need cleaned.</p></div>
+      <div class="step"><div class="n">2</div><h3 data-i="st2t">Get a clear quote</h3><p data-i="st2d">Fixed price agreed upfront — no surprises.</p></div>
+      <div class="step"><div class="n">3</div><h3 data-i="st3t">Relax</h3><p data-i="st3d">We clean, you inspect, and only pay when you're happy.</p></div>
+      <div class="step"><div class="n">4</div><h3 data-i="st4t">Re-book easily</h3><p data-i="st4d">Same reliable cleaner, next visit, one call away.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- reviews -->
+<section id="reviews" style="background:var(--cream)">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="sec-kicker" data-i="revKicker">TESTIMONIALS</span>
+        <h2 class="sec-title" data-i="revTitle">What our customers say</h2>
+      </div>
+    </div>
+    <div class="reviews">
+      <div class="review"><div class="stars" aria-label="5 out of 5 stars"><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div><p data-i="r1t">"Fantastic service! Always helpful, courteous and EASY TO REACH!! That is so important and not easy to find!"</p><div class="who"><div class="av">S</div><div><b>Savannah N.</b><span data-i="r1s">Home cleaning · Al Malaz</span></div></div></div>
+      <div class="review"><div class="stars" aria-label="5 out of 5 stars"><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div><p data-i="r2t">"We are extremely impressed with the professional cleaning services being performed on a daily basis at our facility."</p><div class="who"><div class="av">A</div><div><b>Amina</b><span data-i="r2s">Office cleaning · Olaya</span></div></div></div>
+      <div class="review"><div class="stars" aria-label="5 out of 5 stars"><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div><p data-i="r3t">"Just wanted to give your team a kudos on the carpet cleaning from this past weekend. Great job!"</p><div class="who"><div class="av">H</div><div><b>Hassan</b><span data-i="r3s">Carpet cleaning · An Nakheel</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- contact -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="sec-kicker" data-i="ctKicker">CONTACT US</span>
+        <h2 class="sec-title" data-i="ctTitle">Get your free quote today</h2>
+        <p class="sec-sub" data-i="ctSub">Call, WhatsApp, or send us a message — we reply fast, usually within minutes during working hours.</p>
+      </div>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <ul class="info-list">
+          <li><div class="ic"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><b data-i="c1t">Call us</b><a href="tel:+966561863408">+966 56 186 3408</a><a href="tel:+966562051534">+966 56 205 1534</a></div></li>
+          <li><div class="ic"><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></div><div><b data-i="c2t">WhatsApp</b><a target="_blank" rel="noopener" href="https://wa.me/966561863408?text=Hi%2C%20I%20would%20like%20a%20cleaning%20quote">Chat with us now →</a></div></li>
+          <li><div class="ic"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b data-i="c3t">Location</b><p>Siddiq Road, Riyadh, Saudi Arabia</p></div></li>
+          <li><div class="ic"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div><b data-i="c4t">أوقات العمل</b><p data-i="c4d">السبت – الخميس · 8:00 ص – 5:00 م</p></div></li>
+        </ul>
+      </div>
+      <form class="form" id="quoteForm">
+        <h3 data-i="fTitle">Request a call back</h3>
+        <p data-i="fSub">Tell us a little about your place — we'll call you back with a fixed price.</p>
+        <div class="row">
+          <input type="text" name="name" placeholder="Your name *" required data-i-ph="fName">
+          <input type="tel" name="phone" placeholder="Phone / WhatsApp *" required data-i-ph="fPhone">
+        </div>
+        <select name="service" required>
+          <option value="" data-i="fS0">Select a service…</option>
+          <option data-i="fS1">Home &amp; Villa Cleaning</option>
+          <option data-i="fS2">Hourly Cleaning</option>
+          <option data-i="fS3">Sofa &amp; Carpet Cleaning</option>
+          <option data-i="fS4">Kitchen Deep Clean</option>
+          <option data-i="fS5">Office Cleaning</option>
+          <option data-i="fS6">Other</option>
+        </select>
+        <textarea name="message" rows="3" placeholder="Tell us about your place (size, area, what needs cleaning)…" data-i-ph="fMsg"></textarea>
+        <button class="btn btn-green" type="submit" data-i="fSend">Send Message →</button>
+        <p class="fine" data-i="fFine">We reply within working hours. Your info stays private.</p>
+      </form>
+    </div>
+    <div class="map">
+      <iframe title="Map to our location" loading="lazy" src="https://www.google.com/maps?q=Siddiq+Road+Riyadh+Saudi+Arabia&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CTA band -->
+<section class="ctaband">
+  <div class="wrap">
+    <div>
+      <h2 data-i="ctaTitle">Ready for a spotless home?</h2>
+      <p data-i="ctaSub">Same-day booking available — call before 2 PM.</p>
+    </div>
+    <a class="btn" href="tel:+966561863408"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span data-i="ctaBtn">Call +966 56 186 3408</span></a>
+  </div>
+</section>
+
+<!-- footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#top">
+          <img src="https://riyadhcleaningservice.com/assets/images/resources/logo-1.png" alt="Riyadh Cleaning Service">
+          <span><b>Riyadh Cleaning</b><small data-i="tagline2">Home &amp; Office Cleaning</small></span>
+        </a>
+        <p data-i="fAbout">Professional home and office cleaning in Riyadh. Trained staff, safe products, and results you can see.</p>
+      </div>
+      <div>
+        <h4 data-i="fQuick">Quick Links</h4>
+        <a href="#services" data-i="fS1l">Services</a>
+        <a href="#gallery" data-i="fGal">Gallery</a>
+        <a href="#why" data-i="fWhy">Why Us</a>
+        <a href="#reviews" data-i="fRev">Reviews</a>
+        <a href="#contact" data-i="fCon">Contact</a>
+      </div>
+      <div>
+        <h4 data-i="fServices">Services</h4>
+        <a href="#services" data-i="fS1l2">Home &amp; Villa Cleaning</a>
+        <a href="#services" data-i="fS2l2">Hourly Cleaning</a>
+        <a href="#services" data-i="fS3l2">Sofa &amp; Carpet Cleaning</a>
+        <a href="#services" data-i="fS4l2">Kitchen Deep Clean</a>
+        <a href="#services" data-i="fS5l2">Office Cleaning</a>
+      </div>
+      <div>
+        <h4 data-i="fContact">Contact</h4>
+        <p><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Siddiq Road, Riyadh</p>
+        <p><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:+966561863408">+966 56 186 3408</a></p>
+        <p><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:+966562051534">+966 56 205 1534</a></p>
+        <p><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg> <a target="_blank" rel="noopener" href="https://wa.me/966561863408">WhatsApp us</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Riyadh Cleaning Service. All rights reserved.</span>
+      <span data-i="footTag">A concept landing page — built by Shazid (shazid.webstudio@gmail.com)</span>
+    </div>
+  </div>
+</footer>
+
+<!-- mobile sticky bar -->
+<div class="stickybar">
+  <a class="call" href="tel:+966561863408"><svg class="ic ic-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span data-i="sbCall">Call</span></a>
+  <a class="wa" target="_blank" rel="noopener" href="https://wa.me/966561863408?text=Hi%2C%20I%20would%20like%20a%20cleaning%20quote"><svg class="ic ic-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg> <span data-i="sbWa">WhatsApp</span></a>
+</div>
+
+<script>
+/* ---------- language data ---------- */
+const I = {
+  en: {
+    open:"Open today 8:00 AM – 5:00 PM",
+    serving:'Serving all Riyadh · <a href="tel:+966561863408">+966 56 186 3408</a>',
+    tagline:"Home & Office Cleaning",
+    navServices:"Services", navGallery:"Gallery", navWhy:"Why Us", navReviews:"Reviews", navContact:"Contact",
+    callNow:"Call Now",
+    heroBadge:"Trusted by Riyadh homes & offices",
+    heroTitle:"A Clean Home, <em>Done Right.</em>",
+    heroSub:"Professional home, villa and office cleaning in Riyadh — trained staff, safe products, and a spotless result every single visit.",
+    callNow2:"Call +966 56 186 3408",
+    whatsapp:"WhatsApp Us",
+    heroNote:"<b>Same-day booking</b> — call before 2 PM and we come today.",
+    cardTitle:"Why families pick us",
+    card1:"Trained & background-checked cleaners",
+    card2:"Safe, eco-friendly cleaning products",
+    card3:"On-time, every time — guaranteed",
+    card4:"Satisfaction guarantee: we re-clean free",
+    stat1:"Years local", stat2:"Trained team", stat3:"Fast booking",
+    pageTitle:"Riyadh Cleaning Service — Home & Office Cleaning in Riyadh",
+    demoBanner:'<b>Concept demo</b> — a mobile-first AR/EN landing page for Riyadh Cleaning Service · Built by <a href="mailto:shazid.webstudio@gmail.com">shazid.webstudio@gmail.com</a>',
+    aboutKicker:"ABOUT US",
+    aboutTitle:"Riyadh's trusted local cleaning company",
+    aboutP1:"We are a family-run cleaning company based on Siddiq Road, Riyadh. Every home, villa and office we clean gets the same promise: meticulous attention to detail and a genuinely friendly team.",
+    aboutP2:"No subcontracting, no surprises. Your cleaner is our employee — trained, insured and accountable.",
+    feat1:"100% satisfaction guarantee", feat2:"Transparent flat pricing", feat3:"Eco-friendly products", feat4:"Flexible scheduling",
+    getQuote:"Get a Free Quote →",
+    servKicker:"OUR SERVICES", servTitle:"Everything your home or office needs",
+    servSub:"One trusted team for all your cleaning — book by the hour or a full deep clean.",
+    servBtn:"See All Services →",
+    tag1:"POPULAR", tag2:"BY HOUR", tag3:"FRESH",
+    s1t:"Home & Villa Cleaning", s1d:"From living areas to those hard-to-reach corners — every detail addressed.",
+    s2t:"Hourly Cleaning", s2d:"Flexible part-time cleaning by the hour, perfect for busy families.",
+    s3t:"Sofa & Carpet Cleaning", s3d:"Stains, dust and allergens gone — your sofa and carpets restored.",
+    s4t:"Kitchen Deep Clean", s4d:"Grease, grime and stains removed from every surface and appliance.",
+    s5t:"Window & Floor Cleaning", s5d:"Streak-free windows and spotless floors for that fresh, light feel.",
+    s6t:"Office Cleaning", s6d:"Regular, reliable cleaning that keeps your workplace professional.",
+    galKicker:"OUR WORK", galTitle:"Spotless results, every time",
+    whyKicker:"WHY CHOOSE US", whyTitle:"We make absolutely any place clean, neat & tidy", whySub:"The small things matter — that's why Riyadh families keep us coming back.",
+    w1t:"Quality", w1d:"Commitment to the highest standards on every single visit.",
+    w2t:"Reliability", w2d:"We arrive on time, every time — your schedule is respected.",
+    w3t:"Friendly Team", w3d:"Polite, professional staff you'll be happy to welcome home.",
+    w4t:"Safe Products", w4d:"Family- and pet-friendly cleaning that's gentle and effective.",
+    w5t:"Fair Pricing", w5d:"Clear, upfront quotes. No hidden fees, no surprises.",
+    w6t:"Guarantee", w6d:"Not happy with a corner? We re-clean it free of charge.",
+    prKicker:"HOW IT WORKS", prTitle:"Booked in 3 easy steps",
+    st1t:"Call or WhatsApp", st1d:"Tell us your place, size and what you need cleaned.",
+    st2t:"Get a clear quote", st2d:"Fixed price agreed upfront — no surprises.",
+    st3t:"Relax", st3d:"We clean, you inspect, and only pay when you're happy.",
+    st4t:"Re-book easily", st4d:"Same reliable cleaner, next visit, one call away.",
+    revKicker:"TESTIMONIALS", revTitle:"What our customers say",
+    r1t:'"Fantastic service! Always helpful, courteous and EASY TO REACH!! That is so important and not easy to find!"', r1s:"Home cleaning · Al Malaz",
+    r2t:'"We are extremely impressed with the professional cleaning services being performed on a daily basis at our facility."', r2s:"Office cleaning · Olaya",
+    r3t:'"Just wanted to give your team a kudos on the carpet cleaning from this past weekend. Great job!"', r3s:"Carpet cleaning · An Nakheel",
+    ctKicker:"CONTACT US", ctTitle:"Get your free quote today",
+    ctSub:"Call, WhatsApp, or send us a message — we reply fast, usually within minutes during working hours.",
+    c1t:"Call us", c2t:"WhatsApp", c3t:"Location", c4t:"Working hours",
+    c4d:"Saturday – Thursday · 8:00 AM – 5:00 PM",
+    fTitle:"Request a call back", fSub:"Tell us a little about your place — we'll open WhatsApp with your details.",
+    fName:"Your name *", fPhone:"Phone / WhatsApp *", fMsg:"Tell us about your place (size, area, what needs cleaning)…",
+    fS0:"Select a service…", fS1:"Home & Villa Cleaning", fS2:"Hourly Cleaning", fS3:"Sofa & Carpet Cleaning", fS4:"Kitchen Deep Clean", fS5:"Office Cleaning", fS6:"Other",
+    fSend:"Continue on WhatsApp →", fFine:"Opens WhatsApp with your message. Your info stays private.",
+    ctaTitle:"Ready for a spotless home?", ctaSub:"Same-day booking available — call before 2 PM.", ctaBtn:"Call +966 56 186 3408",
+    fAbout:"Professional home and office cleaning in Riyadh. Trained staff, safe products, and results you can see.",
+    fQuick:"Quick Links", fGal:"Gallery", fWhy:"Why Us", fRev:"Reviews", fCon:"Contact",
+    fServices:"Services", fS1l:"Services", fS1l2:"Home & Villa Cleaning", fS2l2:"Hourly Cleaning", fS3l2:"Sofa & Carpet Cleaning", fS4l2:"Kitchen Deep Clean", fS5l2:"Office Cleaning",
+    fContact:"Contact", footTag:"Concept demo — built by Shazid (shazid.webstudio@gmail.com)"
+  },
+  ar: {
+    open:"مفتوح اليوم 8:00 ص – 5:00 م",
+    serving:'نخدم جميع أنحاء الرياض · <a href="tel:+966561863408">+966 56 186 3408</a>',
+    tagline:"تنظيف المنازل والمكاتب",
+    navServices:"خدماتنا", navGallery:"أعمالنا", navWhy:"لماذا نحن", navReviews:"آراء العملاء", navContact:"تواصل معنا",
+    callNow:"اتصل الآن",
+    heroBadge:"موثوق لدى منازل ومكاتب الرياض",
+    heroTitle:"بيت نظيف، <em>على أصوله.</em>",
+    heroSub:"تنظيف احترافي للمنازل والفلل والمكاتب في الرياض — فريق مدرَّب، مواد آمنة، ونتيجة نظيفة تماماً في كل زيارة.",
+    callNow2:"اتصل +966 56 186 3408",
+    whatsapp:"واتساب",
+    heroNote:"<b>حجز في نفس اليوم</b> — اتصل قبل الساعة 2 ظهراً ونوصل عندك اليوم.",
+    cardTitle:"ليش الأهالي يختاروننا",
+    card1:"عمالة مدرَّبة ومفحوصة",
+    card2:"مواد تنظيف آمنة وصديقة للبيئة",
+    card3:"الالتزام بالموعد في كل مرة — مضمون",
+    card4:"ضمان الرضا: نعيد التنظيف مجاناً",
+    stat1:"سنوات محلية", stat2:"فريق مدرَّب", stat3:"حجز سريع",
+    pageTitle:"خدمة تنظيف الرياض — تنظيف منازل ومكاتب في الرياض",
+    demoBanner:'<b>نموذج تجريبي</b> — صفحة هبوط عربية/إنجليزية لخدمة تنظيف الرياض · إعداد <a href="mailto:shazid.webstudio@gmail.com">shazid.webstudio@gmail.com</a>',
+    aboutKicker:"من نحن",
+    aboutTitle:"شركة التنظيف المحلية الموثوقة في الرياض",
+    aboutP1:"نحن شركة عائلية لخدمات التنظيف في شارع الصديق بالرياض. كل منزل وفيلا ومكتب ننظفه نلتزم فيه بوعد واحد: اهتمام دقيق بأدق التفاصيل وفريق ودود بحق.",
+    aboutP2:"لا مقاولين من الباطن ولا مفاجآت. العامل اللي يوصل عندك هو موظفنا — مدرَّب ومؤمَّن ومسؤول.",
+    feat1:"ضمان رضا 100%", feat2:"أسعار ثابتة وواضحة", feat3:"منتجات صديقة للبيئة", feat4:"مواعيد مرنة",
+    getQuote:"اطلب عرض سعر مجاني ←",
+    servKicker:"خدماتنا", servTitle:"كل ما يحتاجه بيتك أو مكتبك",
+    servSub:"فريق واحد موثوق لكل احتياجات التنظيف — احجز بالساعة أو تنظيف عميق كامل.",
+    servBtn:"كل الخدمات ←",
+    tag1:"الأكثر طلباً", tag2:"بالساعة", tag3:"نظافة منعشة",
+    s1t:"تنظيف المنازل والفلل", s1d:"من غرف المعيشة إلى الزوايا اللي يصعب الوصول لها — كل التفاصيل محل اهتمام.",
+    s2t:"تنظيف بالساعة", s2d:"تنظيف جزئي مرن بالساعة، مثالي للعائلات المشغولة.",
+    s3t:"تنظيف الكنب والسجاد", s3d:"البقع والغبار والحساسية تختفي — كنباتك وسجادك يرجعون كأنهم جدد.",
+    s4t:"تنظيف عميق للمطبخ", s4d:"إزالة الدهون والأوساخ من كل الأسطح والأجهزة.",
+    s5t:"تنظيف النوافذ والأرضيات", s5d:"نوافذ بدون خطوط وأرضيات لامعة تعطي إحساس النظافة والراحة.",
+    s6t:"تنظيف المكاتب", s6d:"تنظيف دوري وموثوق يحافظ على مكان عملك بمظهر احترافي.",
+    galKicker:"أعمالنا", galTitle:"نتائج نظيفة في كل مرة",
+    whyKicker:"ليش تختارنا", whyTitle:"نخلي أي مكان نظيف ومرتب بالكامل", whySub:"التفاصيل الصغيرة هي اللي تفرق — ولهذا ترجع لنا عائلات الرياض.",
+    w1t:"جودة", w1d:"التزام بأعلى المعايير في كل زيارة.",
+    w2t:"موثوقية", w2d:"نصل في الموعد كل مرة — وقتك محترم.",
+    w3t:"فريق ودود", w3d:"عمالة مهذبة ومحترفة يسعدك استقبالهم في بيتك.",
+    w4t:"منتجات آمنة", w4d:"تنظيف لطيف وفعّال وآمن للعائلة والحيوانات الأليفة.",
+    w5t:"أسعار عادلة", w5d:"عروض أسعار واضحة مسبقاً. بدون رسوم خفية أو مفاجآت.",
+    w6t:"ضمان", w6d:"ما عجبك ركن معين؟ نعيد تنظيفه مجاناً.",
+    prKicker:"كيف نعمل", prTitle:"الحجز في 3 خطوات بسيطة",
+    st1t:"اتصل أو واتساب", st1d:"أخبرنا عن مكانك ومساحته وما اللي يحتاج تنظيف.",
+    st2t:"احصل على سعر واضح", st2d:"سعر ثابت متفق عليه مسبقاً — بدون مفاجآت.",
+    st3t:"ارتاح", st3d:"ننظف وتتأكد بنفسك، وما تدفع إلا وأنت راضي.",
+    st4t:"أعد الحجز بسهولة", st4d:"نفس العامل الموثوق، الزيارة الجاية، بمكالمة واحدة.",
+    revKicker:"آراء العملاء", revTitle:"وش يقول عملاؤنا",
+    r1t:"«خدمة رائعة! دايماً متعاونين ومهذبين وسهل التواصل معهم — وهذا الشي مهم وصعب تلاقيه.»", r1s:"تنظيف منزل · الملز",
+    r2t:"«منبهرين جداً بالخدمة الاحترافية اللي نقدمها يومياً في منشأتنا.»", r2s:"تنظيف مكتب · العليا",
+    r3t:"«أبي أشكر فريقكم على تنظيف السجاد نهاية الأسبوع الماضي. شغل ممتاز!»", r3s:"تنظيف سجاد · النخيل",
+    ctKicker:"تواصل معنا", ctTitle:"اطلب عرض سعر مجاني اليوم",
+    ctSub:"اتصل، واتساب، أو أرسل رسالة — نرد بسرعة، غالباً خلال دقائق في أوقات الدوام.",
+    c1t:"اتصل بنا", c2t:"واتساب", c3t:"الموقع", c4t:"أوقات العمل",
+    c4d:"السبت – الخميس · 8:00 ص – 5:00 م",
+    fTitle:"اطلب معاودة اتصال", fSub:"أخبرنا قليلاً عن مكانك — نفتح واتساب برسالتك مباشرة.",
+    fName:"اسمك *", fPhone:"الجوال / واتساب *", fMsg:"أخبرنا عن مكانك (المساحة، الحي، وش اللي يحتاج تنظيف)…",
+    fS0:"اختر الخدمة…", fS1:"تنظيف المنازل والفلل", fS2:"تنظيف بالساعة", fS3:"تنظيف الكنب والسجاد", fS4:"تنظيف عميق للمطبخ", fS5:"تنظيف المكاتب", fS6:"أخرى",
+    fSend:"متابعة عبر واتساب ←", fFine:"يفتح واتساب برسالتك. معلوماتك تبقى خاصة.",
+    ctaTitle:"جاهز لبيت نظيف؟", ctaSub:"حجز في نفس اليوم متاح — اتصل قبل الساعة 2 ظهراً.", ctaBtn:"اتصل +966 56 186 3408",
+    fAbout:"تنظيف احترافي للمنازل والمكاتب في الرياض. عمالة مدرَّبة، مواد آمنة، ونتائج تشوفها بعينك.",
+    fQuick:"روابط سريعة", fGal:"أعمالنا", fWhy:"لماذا نحن", fRev:"آراء العملاء", fCon:"تواصل معنا",
+    fServices:"خدماتنا", fS1l:"خدماتنا", fS1l2:"تنظيف المنازل والفلل", fS2l2:"تنظيف بالساعة", fS3l2:"تنظيف الكنب والسجاد", fS4l2:"تنظيف عميق للمطبخ", fS5l2:"تنظيف المكاتب",
+    fContact:"تواصل معنا", footTag:"نموذج تجريبي — إعداد: شازد (shazid.webstudio@gmail.com)"
+  }
+};
+
+/* ---------- apply language ---------- */
+function applyLang(lang){
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  const dict = I[lang];
+  if (dict.pageTitle) document.title = dict.pageTitle;
+  document.querySelectorAll("[data-i]").forEach(el => {
+    const key = el.getAttribute("data-i");
+    if (dict[key] !== undefined) el.innerHTML = dict[key];
+  });
+  document.querySelectorAll("[data-i-ph]").forEach(el => {
+    const key = el.getAttribute("data-i-ph");
+    if (dict[key] !== undefined) el.placeholder = dict[key].replace(/<[^>]*>/g, "");
+  });
+  document.getElementById("btnEn").classList.toggle("active", lang === "en");
+  document.getElementById("btnAr").classList.toggle("active", lang === "ar");
+  try { localStorage.setItem("rcs-lang", lang); } catch(e){}
+}
+
+function setLang(lang){ applyLang(lang); }
+
+/* ---------- mobile nav ---------- */
+document.getElementById("burger").addEventListener("click", () => {
+  document.getElementById("navLinks").classList.toggle("open");
+});
+document.getElementById("navLinks").addEventListener("click", e => {
+  if (e.target.tagName === "A") document.getElementById("navLinks").classList.remove("open");
+});
+
+/* ---------- form → WhatsApp ---------- */
+document.getElementById("quoteForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  const name = (fd.get("name") || "").toString().trim();
+  const phone = (fd.get("phone") || "").toString().trim();
+  const service = (fd.get("service") || "").toString().trim();
+  const message = (fd.get("message") || "").toString().trim();
+  const lang = document.documentElement.lang;
+  const text = lang === "ar"
+    ? `السلام عليكم، أبغى عرض سعر.\nالاسم: ${name}\nالجوال: ${phone}\nالخدمة: ${service}\nالتفاصيل: ${message || "—"}`
+    : `Hi, I'd like a cleaning quote.\nName: ${name}\nPhone: ${phone}\nService: ${service}\nDetails: ${message || "—"}`;
+  window.open("https://wa.me/966561863408?text=" + encodeURIComponent(text), "_blank", "noopener");
+});
+
+/* ---------- init — Arabic default ---------- */
+document.getElementById("yr").textContent = new Date().getFullYear();
+let saved = "ar";
+try { saved = localStorage.getItem("rcs-lang") || "ar"; } catch(e){}
+applyLang(saved);
+</script>
+</body>
+</html>
